@@ -2,6 +2,7 @@ package argon.layout;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
+import net.minecraft.SharedConstants;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.FrontAndTop;
 import net.minecraft.core.registries.Registries;
@@ -39,6 +40,7 @@ class JigsawMatchTest {
      */
     @BeforeAll
     static void bootstrapGame() {
+        SharedConstants.tryDetectVersion();
         Bootstrap.bootStrap();
     }
 
