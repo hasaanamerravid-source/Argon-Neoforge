@@ -10,7 +10,7 @@ iconFile="assets/argon/icon.png"
 authors="HasaanAmerRavid"
 credits="HasaanAmerRavid"
 displayTest="MATCH_VERSION"
-description='''Lite jigsaw layout and frame cadence for Minecraft 26.3 on NeoForge. Speeds up jigsaw structure layout and paces frames when Max Framerate is below 260. Does not change vanilla structure size or seeds.'''
+description='''Lite jigsaw layout and frame cadence for Minecraft 26.4 on NeoForge. Speeds up jigsaw structure layout and paces frames when Max Framerate is below 260. Does not change vanilla structure size or seeds.'''
 
 [[mixins]]
 config="argon.mixins.json"
